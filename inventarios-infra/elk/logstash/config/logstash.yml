@@ -1,0 +1,4 @@
+http.host: "0.0.0.0"
+
+# Deshabilitar monitoreo x-pack para entorno de desarrollo
+xpack.monitoring.enabled: false
